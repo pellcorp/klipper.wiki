@@ -40,7 +40,13 @@ There looks to be some patches in kl-klipper that may be required, its not clear
     https://github.com/Klipper3d/klipper/commit/44a6a3fcd17473de2a6cb095e2bea83490a04192
 
 - Update toolhead to backfill move queue:
-        https://github.com/Klipper3d/klipper/commit/4826595b4dba5962aa456fee4d2fcb41b8e95802
+    https://github.com/Klipper3d/klipper/commit/4826595b4dba5962aa456fee4d2fcb41b8e95802
+
+   Note: This seems related to: Fix missing MoveQueue in prtouch calls
+       https://github.com/Klipper3d/klipper/commit/71736abd1ed5fc67c4cdca4e0e67bf761dfd8b5b 
+  
+   So I am thinking not required.
+
 
 - noncritical mcus:
     https://github.com/Klipper3d/klipper/commit/e620de1fdacfa81528ce63bf9f0e446fd3e0e857
