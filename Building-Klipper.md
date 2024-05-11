@@ -1,4 +1,6 @@
-There are two aspects to this, we have mostly vanilla klipper that runs on the MIPS board, but then we need to actually build K1 specific firmware for the nozzle and primary mcu, which has to be done via the https://github.com/CrealityOfficial/K1_Series_Klipper repository or a fork of the same, to produce the firmware files.  
+# Building Klipper
+
+There are two aspects to this.  We have mostly vanilla klipper that runs klippy (so c_helper.so + python) and then we actually need firmware to run the klipper process on the board and the nozzle.   This firmware needs to be built with the https://github.com/CrealityOfficial/K1_Series_Klipper or a fork of the same, to produce the firmware files, this is because mainline klipper does not support the MCUs and also the nozzle mcu bootloader will be soft bricked if the firmware file does not have the right checksum.
 
 This fork of the K1 Series klipper seems like it has the most potential for ease of use, because it has a build.sh script to just build the firmware.
 
@@ -12,6 +14,15 @@ The fw/K1 directory is for the existing firmware files copied from the K1_Series
 
 You need the MIPS tool chain for building the C Helper SO, it can be downloaded here:
 https://github.com/ballaswag/k1-discovery/releases/download/1.0.0/mips-gcc720-glibc229.tar.gz
+
+So you extract this tar.gz and add the bin directory to the path, and then you can just run make, so something like:
+
+```
+wget https://github.com/ballaswag/k1-discovery/releases/download/1.0.0/mips-gcc720-glibc229.tar.gz -P $HOME
+tar -zxvf $HOME/mips-gcc720-glibc229.tar.gz -C $HOME
+export PATH=$PATH:$HOME/mips-gcc720-glibc229/bin/
+make
+```
 
 # Patches
 
