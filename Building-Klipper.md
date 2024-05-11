@@ -47,10 +47,5 @@ There looks to be some patches in kl-klipper that may be required, its not clear
 
 - support klipper mcus:
     https://github.com/Klipper3d/klipper/commit/499de9ee7e78448e61cfc9cf7e553e39c9b6dfc6
-    
 
-## Likely patches
-
-- add patch to temp mcu for gd32 soc:
-    https://github.com/Klipper3d/klipper/commit/693d1e51813c3db292e05612f1f14ea97af1bbc3
 
