@@ -28,30 +28,3 @@ make
 
 There looks to be some patches in kl-klipper that may be required, its not clear to me yet which ones are required, many of the commits to k1-klipper are config files and prtouch specific stuff which I do not need.
 
-## Possible Patches
-
-- sent_time alteration in clocksync.py:
-    https://github.com/Klipper3d/klipper/commit/dc3f84e3f888644294e44374452918b3272c23f9
-
-- Add supporting def for get_pin_info to stepper.py:
-    https://github.com/Klipper3d/klipper/commit/b153c0eca66ca3aa3754aecde4264afd497c0e8b
-
-- Update homing.py to fiz self.stepper_z_sensorless_flag missing:
-    https://github.com/Klipper3d/klipper/commit/44a6a3fcd17473de2a6cb095e2bea83490a04192
-
-- Update toolhead to backfill move queue:
-    https://github.com/Klipper3d/klipper/commit/4826595b4dba5962aa456fee4d2fcb41b8e95802
-
-   Note: This seems related to: Fix missing MoveQueue in prtouch calls
-       https://github.com/Klipper3d/klipper/commit/71736abd1ed5fc67c4cdca4e0e67bf761dfd8b5b 
-  
-   So I am thinking not required.
-
-
-- noncritical mcus:
-    https://github.com/Klipper3d/klipper/commit/e620de1fdacfa81528ce63bf9f0e446fd3e0e857
-
-- support klipper mcus:
-    https://github.com/Klipper3d/klipper/commit/499de9ee7e78448e61cfc9cf7e553e39c9b6dfc6
-
-
