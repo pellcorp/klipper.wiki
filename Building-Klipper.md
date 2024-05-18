@@ -23,8 +23,3 @@ tar -zxvf $HOME/mips-gcc720-glibc229.tar.gz -C $HOME
 export PATH=$PATH:$HOME/mips-gcc720-glibc229/bin/
 make
 ```
-
-# Patches
-
-There looks to be some patches in kl-klipper that may be required, its not clear to me yet which ones are required, many of the commits to k1-klipper are config files and prtouch specific stuff which I do not need.
-
