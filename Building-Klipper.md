@@ -9,11 +9,11 @@ The fw/K1 directory is for the existing firmware files copied from the K1_Series
 The current firmware files are from here:
 https://github.com/K1-Klipper/klipper/tree/master/fw/K1
 
-At some point I will have to build new nozzle firmware at least, at that point I will be looking to the approach used by this fork of k1-series klipper which has a build.sh script for building the MCU firmware: https://github.com/cryoz/K1_Series_Klipper
+At some point I will have to build new nozzle firmware at least, at that point I will be looking to the approach used by this fork of k1-series klipper which has a build.sh script for building the mcu, bed and nozzle firmware: https://github.com/cryoz/K1_Series_Klipper
 
 ## TODO
 
-I probably should investigate building the MCU firmware as its very old, and perhaps things like the bl24c16f might actually work, but currently we disable it because the MCU firmware is so old.
+I probably should investigate building the MCU firmware as its very old, and perhaps things like the `bl24c16f` might actually work, but currently we disable it because the MCU firmware is so old.
 
 # C Helper SO
 
@@ -28,3 +28,5 @@ tar -zxvf $HOME/mips-gcc720-glibc229.tar.gz -C $HOME
 export PATH=$PATH:$HOME/mips-gcc720-glibc229/bin/
 make
 ```
+
+You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.   It is important not to commit the .o files though as they are not excluded, so don't do something crazy like `git add --all` !!!
