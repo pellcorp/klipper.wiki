@@ -30,3 +30,7 @@ make
 ```
 
 You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.   It is important not to commit the .o files though as they are not .gitignored, so don't do something crazy like `git add --all` !!!
+
+# References
+
+https://github.com/xand3r40r93
