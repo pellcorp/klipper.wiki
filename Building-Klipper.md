@@ -29,4 +29,4 @@ export PATH=$PATH:$HOME/mips-gcc720-glibc229/bin/
 make
 ```
 
-You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.   It is important not to commit the .o files though as they are not excluded, so don't do something crazy like `git add --all` !!!
+You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.   It is important not to commit the .o files though as they are not .gitignored, so don't do something crazy like `git add --all` !!!
