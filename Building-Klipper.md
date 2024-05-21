@@ -26,5 +26,7 @@ export PATH=$PATH:$HOME/mips-gcc720-glibc229/bin/
 make
 ```
 
+TODO - according to @balla, apparently if we copy over the .so and the .o files we don't need to hack the init.py file, will have to look at that.
+
 You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.   It is important not to commit the .o files though as they are not .gitignored, so don't do something crazy like `git add --all` !!!
 
