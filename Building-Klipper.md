@@ -10,7 +10,7 @@ The current firmware files are from here: https://github.com/K1-Klipper/klipper/
 
 # Building K1 MCU and Nozzle Firmware
 
-https://github.com/pellcorp/K1_Series_Klipper/wiki/Compile-new-firmware
+https://github.com/pellcorp/klipper/wiki/Compile-new-mcu-and-klipper_mcu-firmware
 
 # C Helper SO
 
