@@ -31,8 +31,15 @@ docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build $PWD/build.sh
 
 - https://github.com/cryoz/K1_tenso_manual/blob/main/README_ENG.md
 
-# Notes
+# Install Docker
 
-- main mcu: gd32f303xe
-- leveling mcu: gd32e230x8
-- nozzle mcu: gd32f303xb
+```
+sudo true
+sudo apt-get update && sudo apt-get -y install ca-certificates curl gnupg
+sudo install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+sudo chmod a+r /etc/apt/keyrings/docker.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt-get update
+sudo apt-get install -y docker-ce docker-compose docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
