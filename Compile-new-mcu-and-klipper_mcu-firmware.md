@@ -33,6 +33,18 @@ docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build $PWD/build.sh
 
 # Install Docker
 
+## Ubuntu 24.04
+
+This is easy as its in the default packages:
+
+```
+sudo apt install docker.io
+```
+
+**Source:** https://linuxconfig.org/quick-docker-installation-on-ubuntu-24-04
+
+Ubuntu 22.04 and earlier
+
 ```
 sudo true
 sudo apt-get update
