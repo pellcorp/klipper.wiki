@@ -20,10 +20,8 @@ https://github.com/ballaswag/k1-discovery/releases/download/1.0.0/mips-gcc720-gl
 So you extract this tar.gz and add the bin directory to the path, and then you can just run make, so something like:
 
 ```
-wget https://github.com/ballaswag/k1-discovery/releases/download/1.0.0/mips-gcc720-glibc229.tar.gz -P $HOME
-tar -zxvf $HOME/mips-gcc720-glibc229.tar.gz -C $HOME
-export PATH=$PATH:$HOME/mips-gcc720-glibc229/bin/
-make
+cd klippy/chelper
+sudo docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $PWD && make"
 ```
-You must commit the .o files and c_helper.so, to prevent klipper trying to recompile them at runtime.  You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.
 
+You must commit the .o files and c_helper.so, to prevent klipper trying to recompile them at runtime.  You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.
