@@ -21,7 +21,7 @@ So you extract this tar.gz and add the bin directory to the path, and then you c
 
 ```
 cd klippy/chelper
-sudo docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $PWD && make"
+sudo docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $PWD && make clean && make"
 ```
 
 You must commit the .o files and c_helper.so, to prevent klipper trying to recompile them at runtime.  You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.
