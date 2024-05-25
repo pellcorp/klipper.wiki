@@ -14,10 +14,7 @@ https://github.com/pellcorp/klipper/wiki/Compile-new-mcu-and-klipper_mcu-firmwar
 
 # C Helper SO
 
-You need the MIPS tool chain for building the C Helper SO, it can be downloaded here:
-https://github.com/ballaswag/k1-discovery/releases/download/1.0.0/mips-gcc720-glibc229.tar.gz
-
-So you extract this tar.gz and add the bin directory to the path, and then you can just run make, so something like:
+Just use my docker to do builds it has the mips tool chain
 
 ```
 cd klippy/chelper
