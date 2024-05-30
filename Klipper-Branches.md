@@ -14,5 +14,6 @@ The old_k1_series_klipper can currently not build the host firmware due to a com
 
 # References
 
+- https://github.com/K1-Klipper/klipper
 - https://github.com/CrealityOfficial/K1_Series_Klipper
 - https://github.com/cryoz/K1_Series_Klipper
