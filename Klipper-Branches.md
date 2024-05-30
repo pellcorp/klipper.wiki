@@ -10,6 +10,8 @@ The `k1_series_klipper_prtouch` branch is CrealityOfficial/K1_Series_Klipper cod
 
 The `old_k1_series_klipper` branch is CrealityOfficial/K1_Series_Klipper plus some config files and build scripts to make it possible to rebuild original firmware files more easily, mostly here for reference purposes.
 
+The old_k1_series_klipper can currently not build the host firmware due to a compilation failure, but its only there for historic reasons only so I am not worried about it.
+
 # References
 
 - https://github.com/CrealityOfficial/K1_Series_Klipper
