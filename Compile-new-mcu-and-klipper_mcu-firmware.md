@@ -19,7 +19,12 @@ So you can just run:
 docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build $PWD/build.sh
 ```
 
+You will find all the firmware output to the outfw/ directory
 
+```
+$ ls outfw/
+bed0_110_G21-bed0_005_000.bin  klipper_mcu  mcu0_120_G32-mcu0_005_000.bin  noz0_120_G30-noz0_008_000.bin
+```
 
 **Source:** https://github.com/cryoz/K1_tenso_manual/blob/main/README_ENG.md
 
