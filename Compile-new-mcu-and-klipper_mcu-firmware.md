@@ -1,6 +1,25 @@
-This firmware needs to be built with this repository as its a fork of K1-Series-Klipper.  
+## Building Klipper
 
-# Building
+For K1 we need to prebuild the klippy/chelper and also build firmware for the Nozzle, Bed, MCU and Klipper MCU.  Normally this stuff would be built by klipper on the host (such as a rpi), unfortunately a K1 does not have a gcc compiler and it would probably be pretty slow anyway
+
+So we need to prebuild:
+
+- klipper/chelper/c_helper.so
+- /usr/bin/klipper_mcu
+- noz, mcu and bed firmware
+
+**Note:** Technically for our purposes we don't actually need to build the bed firmware as we are not using it for levelling, however we may end up merging in an open source solution to be able to use the levelling sensors in the bed at some point.
+
+# C Helper SO
+
+```
+cd klippy/chelper
+sudo docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $PWD && make clean && make"
+```
+
+You must commit the .o files and c_helper.so, to prevent klipper trying to recompile them at runtime.  You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.
+
+# Building Nozzle, Bed, Mcu and Klipper MCU
 
 There are actually 4 targets to be built:
 
@@ -21,6 +40,9 @@ You will find all the firmware output to the outfw/ directory
 $ ls outfw/
 bed0_110_G21-bed0_005_000.bin  klipper_mcu  mcu0_120_G32-mcu0_005_000.bin  noz0_120_G30-noz0_008_000.bin
 ```
+These all get copied to my `pellcorp/creality` repo and the `k1/fw/K1` directory and merged.  This is where the slightly modified S13mcu_update goes looking for the updated firmware files.
+
+**Note:** There are plans to simplify this process a little bit, so the `k1/fw/K1` may change somewhat.
 
 # Reference
 
