@@ -1,4 +1,4 @@
-## Building Klipper
+## Compiling Klipper
 
 For K1 we need to prebuild the klippy/chelper and also build firmware for the Nozzle, Bed, MCU and Klipper MCU.  Normally this stuff would be built by klipper on the host (such as a rpi), unfortunately a K1 does not have a gcc compiler and it would probably be pretty slow anyway
 
