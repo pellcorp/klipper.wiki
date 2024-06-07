@@ -2,18 +2,14 @@ This firmware needs to be built with this repository as its a fork of K1-Series-
 
 # Building
 
-The very useful build.sh script solution from cryoz was merged to this repo to make building all 3 firmware bin much simpler, even though we don't use the bed, I left the scripts as default when bringing in the commit from cryoz repo.
-
-There are actually 4 targets to be built, currently the build.sh only supports building 3 of them, so we need to build:
+There are actually 4 targets to be built:
 
 - mcu
 - nozzle
 - bed
 - host
 
-I have updated the build scripts from cryoz to handle the host build too
-
-So you can just run:
+You can build them all by just running the build.sh script:
 
 ```
 docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build $PWD/build.sh
@@ -25,16 +21,6 @@ You will find all the firmware output to the outfw/ directory
 $ ls outfw/
 bed0_110_G21-bed0_005_000.bin  klipper_mcu  mcu0_120_G32-mcu0_005_000.bin  noz0_120_G30-noz0_008_000.bin
 ```
-
-**Source:** https://github.com/cryoz/K1_tenso_manual/blob/main/README_ENG.md
-
-# Reference
-
-- https://github.com/cryoz/K1_Series_Klipper 
-
-- https://github.com/xand3r40r93/CR4CU220812S11/blob/v1.2.9.15/usr/share/klipper/src/configs/%E4%B8%B2%E5%8F%A3%E5%8D%87%E7%BA%A7MCU%E5%9B%BA%E4%BB%B6.md
-
-- https://github.com/cryoz/K1_tenso_manual/blob/main/README_ENG.md
 
 # Install Docker
 
@@ -61,3 +47,13 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.
 sudo apt-get update
 sudo apt-get install -y docker-ce docker-compose docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
+
+# Reference
+
+- https://github.com/cryoz/K1_Series_Klipper 
+
+The very useful build.sh script solution from cryoz was merged to this repo to make building all 3 firmware bin much simpler, I adjusted the scripts a little and added the new one for the host.
+
+- https://github.com/xand3r40r93/CR4CU220812S11/blob/v1.2.9.15/usr/share/klipper/src/configs/%E4%B8%B2%E5%8F%A3%E5%8D%87%E7%BA%A7MCU%E5%9B%BA%E4%BB%B6.md
+
+- https://github.com/cryoz/K1_tenso_manual/blob/main/README_ENG.md
