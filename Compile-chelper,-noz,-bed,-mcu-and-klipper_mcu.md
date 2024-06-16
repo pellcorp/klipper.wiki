@@ -8,7 +8,7 @@ So we need to prebuild:
 - /usr/bin/klipper_mcu
 - noz, mcu and bed firmware
 
-**Note:** Technically for our purposes we don't actually need to build the bed firmware as we are not using it for levelling, however we may end up merging in an open source solution to be able to use the levelling sensors in the bed at some point.
+**Note:** Technically for our purposes we don't actually need to build the bed firmware as we are not using it for levelling, however we will end up merging an open source solution to be able to use the levelling sensors in the bed at some point.
 
 # C Helper SO
 
