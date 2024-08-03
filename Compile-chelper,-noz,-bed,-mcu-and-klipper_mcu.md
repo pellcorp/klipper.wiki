@@ -1,6 +1,6 @@
 ## Compiling Klipper
 
-For K1 we need to prebuild the klippy/chelper and also build firmware for the Nozzle, Bed and MCU.  Normally this stuff would be built by klipper on the host (such as a rpi), unfortunately a K1 does not have a gcc compiler and it would probably be pretty slow anyway.
+For K1 we need to prebuild the klippy/chelper and also build firmware for the Btt Eddy, Nozzle, Bed and MCU.  Normally this stuff would be built by klipper on the host (such as a rpi), unfortunately a K1 does not have a gcc compiler and it would probably be pretty slow anyway.
 
 So we need to prebuild:
 
@@ -18,12 +18,13 @@ sudo docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $
 
 You must commit the c_helper.so, to prevent klipper trying to recompile it at runtime.  You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.
 
-# Building Nozzle, Bed and Mcu
-There are actually 3 targets to be built:
+# Building Nozzle, Bed, Mcu and BTT Eddy
+There are 4 targets to be built:
 
 - mcu
 - nozzle
 - bed
+- btt eddy
 
 You can build them all by just running the build.sh script:
 
@@ -35,11 +36,10 @@ You will find all the firmware output to the fw/K1/ directory
 
 ```
 $ ls fw/K1/
-bed0_110_G21-bed0_005_000.bin   mcu0_120_G32-mcu0_005_000.bin  noz0_120_G30-noz0_008_000.bin
+bed0_110_G21-bed0_005_000.bin   mcu0_120_G32-mcu0_005_000.bin  noz0_120_G30-noz0_008_000.bin   btteddy.uf2
 ```
 
 These new firmware need to be committed to klipper repo
-
 
 # Reference
 
