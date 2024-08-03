@@ -5,7 +5,7 @@ For K1 we need to prebuild the klippy/chelper and also build firmware for the Bt
 So we need to prebuild:
 
 - klipper/chelper/c_helper.so
-- noz, mcu and bed firmware
+- noz, mcu, bed and btteddy firmware
 
 **Note:** Technically for our purposes we don't actually need to build the bed firmware as we are not using it for levelling, however we will end up merging an open source solution to be able to use the leveling sensors in the bed at some point.
 
