@@ -13,7 +13,7 @@ So we need to prebuild:
 
 ```
 cd klippy/chelper
-sudo docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $PWD && make clean && make"
+docker run -ti -v $PWD:$PWD pellcorp/k1-klipper-fw-build /bin/bash -c "cd $PWD && make clean && make"
 ```
 
 You must commit the c_helper.so, to prevent klipper trying to recompile it at runtime.  You will need to force commit the c_helper.so using something like `git add -f c_helper.so`.
